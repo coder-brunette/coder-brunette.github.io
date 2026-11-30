@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabinda Hayat – ML Engineer and Data Scientist</title>
+<meta name="description" content="Machine learning engineer and data scientist working on experimentation, ML systems and ad-tech. Projects, experience and contact.">
+<style>
+:root {
+  --bg: #fbfbfa;
+  --text: #1c2229;
+  --muted: #5d6772;
+  --line: #dcdfe3;
+  --accent: #1d4f6e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181d;
+    --text: #e7eaee;
+    --muted: #98a2ad;
+    --line: #2b323a;
+    --accent: #7fb6d6;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 72px 24px 96px; }
+h1, h2, h3 { font-family: "Iowan Old Style", Georgia, "Times New Roman", serif; font-weight: 600; line-height: 1.25; margin: 0; }
+h1 { font-size: 2.3rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.35rem; margin: 64px 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+h3 { font-size: 1.1rem; }
+p { margin: 12px 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.headline { color: var(--muted); font-size: 1.15rem; margin: 6px 0 20px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px; }
+.project { padding: 22px 0; border-bottom: 1px solid var(--line); }
+.project:last-child { border-bottom: 0; }
+.project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.status { color: var(--muted); font-size: 0.9rem; }
+.tags { color: var(--muted); font-size: 0.92rem; margin: 2px 0 8px; }
+.result { margin: 8px 0 0; }
+.job { margin: 20px 0; }
+.job p { margin: 2px 0; }
+ul { margin: 8px 0 0; padding-left: 20px; }
+li { margin: 6px 0; }
+.when { color: var(--muted); font-size: 0.92rem; }
+footer { margin-top: 72px; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 520px) {
+  main { padding-top: 48px; }
+  h1 { font-size: 1.9rem; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Tabinda Hayat</h1>
+  <p class="headline">Machine learning engineer and data scientist: experimentation, ML systems and ad-tech.</p>
+  <p>I have 5+ years of experience building and deploying ML systems across AdTech, cloud and enterprise settings, with a focus on measuring what actually works. My work includes fraud detection, spend optimization and experimentation, and I'm now building a set of end-to-end projects in public.</p>
+  <div class="links">
+    <a href="mailto:tabindahayat2@gmail.com">Email</a>
+    <a href="https://github.com/coder-brunette">GitHub</a>
+    <a href="https://www.linkedin.com/in/tabindahayat">LinkedIn</a>
+    <a href="Tabinda_Hayat_Resume.pdf">CV</a>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="project">
+    <div class="project-head">
+      <h3>Real-time fraud detection</h3>
+      <span class="status">In progress</span>
+    </div>
+    <p class="tags">Python, LightGBM, Kafka, Redis, FastAPI, Docker, MLflow</p>
+    <p>Scores card transactions as they arrive, with point-in-time features, a latency target under 100 ms, drift monitoring and a cost-based decision threshold.</p>
+    <p class="result">Result: PR-AUC XX at 1% false-positive rate. <a href="https://github.com/coder-brunette/fraud-detection">Code</a></p>
+  </article>
+
+  <!-- COMING SOON: when a project below has a working repo and README,
+       delete this comment's opening and closing markers around it.
+       Delete the whole block if you don't need it. Do not put other comments inside.
+
+  <article class="project">
+    <div class="project-head">
+      <h3>A/B testing and causal uplift framework</h3>
+      <span class="status">Complete</span>
+    </div>
+    <p class="tags">Python, CUPED, sequential testing, uplift models, Criteo uplift data</p>
+    <p>Measures experiment lift with variance reduction and finds which users actually respond to a treatment.</p>
+    <p class="result">Result: XX% variance reduction, uplift model improves targeting by XX%. <a href="https://github.com/coder-brunette/ab-uplift">Code</a></p>
+  </article>
+
+  <article class="project">
+    <div class="project-head">
+      <h3>Demand forecasting platform</h3>
+      <span class="status">Complete</span>
+    </div>
+    <p class="tags">Python, LightGBM, Airflow, MLflow, M5 Walmart data</p>
+    <p>Forecasts 28-day sales per item and store, with rolling backtests, scheduled retraining and a forecast dashboard.</p>
+    <p class="result">Result: WRMSSE XX vs XX baseline. <a href="https://github.com/coder-brunette/demand-forecasting">Code</a></p>
+  </article>
+
+  <article class="project">
+    <div class="project-head">
+      <h3>CTR prediction and bandit optimization</h3>
+      <span class="status">Complete</span>
+    </div>
+    <p class="tags">Python, DeepFM, calibration, multi-armed bandits, Criteo display ads</p>
+    <p>Predicts click probability on sparse ad data, then allocates budget across creatives with a bandit tested on replayed logs.</p>
+    <p class="result">Result: log loss XX, calibration error XX. <a href="https://github.com/coder-brunette/ctr-bandit">Code</a></p>
+  </article>
+
+  <article class="project">
+    <div class="project-head">
+      <h3>Two-stage recommendation engine</h3>
+      <span class="status">Complete</span>
+    </div>
+    <p class="tags">Python, PyTorch, two-tower retrieval, LightGBM ranker</p>
+    <p>Retrieves candidate items with learned embeddings, then ranks them with a second model.</p>
+    <p class="result">Result: NDCG@10 XX, recall@100 XX. <a href="https://github.com/coder-brunette/recommender">Code</a></p>
+  </article>
+
+  <article class="project">
+    <div class="project-head">
+      <h3>RAG system with an evaluation framework</h3>
+      <span class="status">Complete</span>
+    </div>
+    <p class="tags">Python, embeddings, vector search, LLM APIs, SEC filings</p>
+    <p>Answers questions over company filings with citations, and scores retrieval quality and answer faithfulness.</p>
+    <p class="result">Result: retrieval hit rate XX%, faithfulness XX%. <a href="https://github.com/coder-brunette/rag-eval">Code</a></p>
+  </article>
+
+  <article class="project">
+    <div class="project-head">
+      <h3>Grocery shelf scanner</h3>
+      <span class="status">Complete</span>
+    </div>
+    <p class="tags">Python, PyTorch, object detection, SKU-110K</p>
+    <p>Detects products on store shelves and flags empty gaps for restocking.</p>
+    <p class="result">Result: mAP XX. <a href="https://github.com/coder-brunette/shelf-scanner">Code</a></p>
+  </article>
+
+  END OF COMING SOON -->
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Senior data analyst, Affle (Jampp)</h3>
+    <p class="when">Bangalore, Jan 2026 to present</p>
+    <ul>
+      <li>Built a hybrid fraud-detection system (Isolation Forest, anomaly detection, rule-based signals) across 250+ apps, cutting wasted ad spend by about 13%.</li>
+      <li>Ran 5+ controlled A/B experiments across 20+ mobile campaigns, reducing the dead-spend ratio from 50% to under 12%.</li>
+      <li>Built ML-driven traffic segmentation that cut spend on poor-performing traffic by about 45% on campaigns of $10K+ per day.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Data analyst, Backerlabs Technologies</h3>
+    <p class="when">Sunnyvale, California, Feb 2025 to Jan 2026</p>
+    <ul>
+      <li>Owned experimentation workflows (A/B testing, regression, causal inference) and delivered experiment reports and decision memos for ads and marketing teams.</li>
+      <li>Built SAS, Python and SQL pipelines over millions of customer events to optimize YouTube ad placement.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Data scientist (volunteer), CrowdDoing</h3>
+    <p class="when">San Jose, California, Mar 2024 to Feb 2025</p>
+    <ul>
+      <li>Built Random Forest and XGBoost models with about 95% accuracy for mental health behavior prediction.</li>
+      <li>Built ETL and data-validation pipelines for 3,000+ user health datasets, with automated Power BI reporting.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Machine learning engineer, Tata Consultancy Services</h3>
+    <p class="when">Bengaluru, Mar 2019 to Jul 2022</p>
+    <ul>
+      <li>Built Azure ML production pipelines (IoT Hub, Azure ML, AKS, CI/CD) for distributed training and low-latency inference.</li>
+      <li>Built a computer vision defect-detection system (Faster R-CNN, OpenCV) with 92% accuracy, and benchmarked ResNet50 and YOLOv3.</li>
+      <li>Cut cost per product by 46% in factory logistics simulations using reinforcement learning.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="job">
+    <h3>M.P.S. in Data Sciences and Applications</h3>
+    <p class="when">University at Buffalo, State University of New York, 2024</p>
+  </div>
+  <div class="job">
+    <h3>B.E. in Computer Science and Engineering</h3>
+    <p class="when">Chhattisgarh Swami Vivekanand Technical University, 2018</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p>Python, SQL, PySpark, R. Machine learning, deep learning, A/B testing, causal inference, MLOps. LLMs, RAG, computer vision, NLP. AWS, Azure, GCP, Docker, Kubernetes, MLflow, Airflow.</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Tabinda Hayat</p>
+</footer>
+
+</main>
+</body>
+</html>
