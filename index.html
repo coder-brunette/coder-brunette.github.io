@@ -40,7 +40,9 @@ h3 { font-size: 1.1rem; }
 p { margin: 12px 0; }
 a { color: var(--accent); text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.headline { color: var(--muted); font-size: 1.15rem; margin: 6px 0 20px; }
+.intro { display: flex; align-items: center; gap: 24px; margin-bottom: 8px; }
+.photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line); }
+.headline { color: var(--muted); font-size: 1.15rem; margin: 6px 0 0; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px; }
 .project { padding: 22px 0; border-bottom: 1px solid var(--line); }
 .project:last-child { border-bottom: 0; }
@@ -57,6 +59,7 @@ footer { margin-top: 72px; color: var(--muted); font-size: 0.9rem; }
 @media (max-width: 520px) {
   main { padding-top: 48px; }
   h1 { font-size: 1.9rem; }
+  .intro { flex-direction: column; align-items: flex-start; gap: 16px; }
 }
 </style>
 </head>
@@ -64,8 +67,13 @@ footer { margin-top: 72px; color: var(--muted); font-size: 0.9rem; }
 <main>
 
 <header>
-  <h1>Tabinda Hayat</h1>
-  <p class="headline">Machine learning engineer and data scientist: experimentation, ML systems and ad-tech.</p>
+  <div class="intro">
+    <img class="photo" src="Headshot.jpg" alt="Portrait of Tabinda Hayat" width="112" height="112">
+    <div>
+      <h1>Tabinda Hayat</h1>
+      <p class="headline">Machine learning engineer and data scientist: experimentation, ML systems and ad-tech.</p>
+    </div>
+  </div>
   <p>I have 5+ years of experience building and deploying ML systems across AdTech, cloud and enterprise settings, with a focus on measuring what actually works. My work includes fraud detection, spend optimization and experimentation, and I'm now building a set of end-to-end projects in public.</p>
   <div class="links">
     <a href="mailto:tabindahayat2@gmail.com">Email</a>
